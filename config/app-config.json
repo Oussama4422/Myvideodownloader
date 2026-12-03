@@ -1,41 +1,41 @@
 {
   "schemaVersion": 2,
   "update": {
-    "latestVersionCode": 10506,
-    "latestVersionName": "1.5.6",
-    "released": "2026-11-25",
+    "latestVersionCode": 10605,
+    "latestVersionName": "1.6.5",
+    "released": "2026-12-03",
     "changelog": {
-      "en": "• New icon\n• New home screen: paste a link, with a tutorial that shows how to share a video from an app or a web page from your browser\n• Simpler download pages\n• Terms of use to accept once, readable again from the menu",
-      "fr": "• Nouvelle icône\n• Nouvel écran d'accueil : collez un lien, avec un tutoriel qui montre comment partager une vidéo depuis une application ou une page web depuis le navigateur\n• Pages de téléchargement simplifiées\n• Conditions d'utilisation à accepter une fois, à relire depuis le menu",
-      "ar": "• أيقونة جديدة\n• شاشة رئيسية جديدة: الصق رابطًا، مع شرح يوضح كيفية مشاركة فيديو من تطبيق أو صفحة ويب من المتصفح\n• صفحات تنزيل أبسط\n• شروط استخدام تُقبل مرة واحدة ويمكن قراءتها مجددًا من القائمة",
-      "de": "• Neues Symbol\n• Neuer Startbildschirm: Link einfügen, mit einer Anleitung, die zeigt, wie man ein Video aus einer App oder eine Webseite aus dem Browser teilt\n• Einfachere Download-Seiten\n• Nutzungsbedingungen, einmal zu akzeptieren und im Menü erneut lesbar",
-      "es": "• Nuevo icono\n• Nueva pantalla de inicio: pega un enlace, con un tutorial que muestra cómo compartir un vídeo desde una app o una página web desde el navegador\n• Páginas de descarga más sencillas\n• Condiciones de uso que se aceptan una vez y se pueden volver a leer desde el menú",
-      "he": "• סמל חדש\n• מסך בית חדש: הדביקו קישור, עם מדריך שמראה איך לשתף סרטון מאפליקציה או דף אינטרנט מהדפדפן\n• דפי הורדה פשוטים יותר\n• תנאי שימוש שמאשרים פעם אחת ואפשר לקרוא שוב מהתפריט",
-      "hi": "• नया आइकन\n• नई होम स्क्रीन: लिंक पेस्ट करें, साथ में एक ट्यूटोरियल जो बताता है कि किसी ऐप से वीडियो या ब्राउज़र से वेब पेज कैसे शेयर करें\n• आसान डाउनलोड पेज\n• उपयोग की शर्तें, जिन्हें एक बार स्वीकार करना है और मेन्यू से फिर पढ़ा जा सकता है",
-      "it": "• Nuova icona\n• Nuova schermata iniziale: incolla un link, con un tutorial che mostra come condividere un video da un'app o una pagina web dal browser\n• Pagine di download più semplici\n• Condizioni d'uso da accettare una volta, da rileggere dal menu",
-      "ja": "• 新しいアイコン\n• 新しいホーム画面：リンクを貼り付けるだけ。アプリから動画を、ブラウザからウェブページを共有する方法をチュートリアルで紹介\n• ダウンロードページをシンプルに\n• 利用規約：最初に一度同意し、メニューからいつでも読めます",
-      "ko": "• 새 아이콘\n• 새 홈 화면: 링크를 붙여넣고, 앱에서 동영상을 또는 브라우저에서 웹 페이지를 공유하는 방법을 튜토리얼로 확인하세요\n• 더 간단해진 다운로드 페이지\n• 한 번만 동의하면 되는 이용 약관, 메뉴에서 다시 볼 수 있음",
-      "pt": "• Novo ícone\n• Nova tela inicial: cole um link, com um tutorial que mostra como compartilhar um vídeo de um app ou uma página da web pelo navegador\n• Páginas de download mais simples\n• Termos de uso para aceitar uma vez, que podem ser relidos no menu",
-      "ru": "• Новый значок\n• Новый главный экран: вставьте ссылку; инструкция показывает, как поделиться видео из приложения или веб-страницей из браузера\n• Упрощённые страницы загрузки\n• Условия использования: принимаются один раз, их можно перечитать в меню",
-      "zh": "• 全新图标\n• 全新主屏幕：粘贴链接即可，并附有教程，介绍如何从应用分享视频或从浏览器分享网页\n• 更简洁的下载页面\n• 使用条款：只需同意一次，可随时在菜单中重新查看"
+      "en": "• Now works on Android 8 and later\n• The update keeps downloading when you leave the app, with its progress in a notification\n• Ads now help keep the app free\n• Simpler menu\n• Donations are now accepted in Bitcoin only",
+      "fr": "• Fonctionne désormais à partir d'Android 8\n• La mise à jour continue de se télécharger quand vous quittez l'application, avec sa progression dans une notification\n• Des publicités aident désormais à garder l'application gratuite\n• Menu simplifié\n• Les dons se font désormais uniquement en Bitcoin",
+      "ar": "• يعمل الآن على Android 8 والإصدارات الأحدث\n• يستمر تنزيل التحديث عند مغادرة التطبيق، مع عرض التقدّم في إشعار\n• تساعد الإعلانات الآن على إبقاء التطبيق مجانيًا\n• قائمة أبسط\n• أصبحت التبرعات الآن عبر بيتكوين فقط",
+      "de": "• Läuft jetzt ab Android 8\n• Das Update lädt weiter, wenn du die App verlässt, mit dem Fortschritt in einer Benachrichtigung\n• Werbung hilft jetzt, die App kostenlos zu halten\n• Einfacheres Menü\n• Spenden sind jetzt nur noch per Bitcoin möglich",
+      "es": "• Ahora funciona desde Android 8\n• La actualización sigue descargándose cuando sales de la app, con su progreso en una notificación\n• Ahora los anuncios ayudan a mantener la app gratuita\n• Menú más sencillo\n• Las donaciones ahora solo se aceptan en Bitcoin",
+      "he": "• עובדת עכשיו מ-Android 8 ומעלה\n• העדכון ממשיך לרדת גם כשיוצאים מהאפליקציה, וההתקדמות מוצגת בהתראה\n• פרסומות עוזרות מעכשיו לשמור על האפליקציה חינמית\n• תפריט פשוט יותר\n• התרומות מתקבלות מעכשיו בביטקוין בלבד",
+      "hi": "• अब Android 8 और उसके बाद के वर्शन पर चलता है\n• ऐप छोड़ने पर भी अपडेट डाउनलोड होता रहता है, और उसकी प्रगति सूचना में दिखती है\n• अब विज्ञापन ऐप को मुफ़्त रखने में मदद करते हैं\n• आसान मेनू\n• दान अब सिर्फ़ Bitcoin से होते हैं",
+      "it": "• Ora funziona da Android 8 in poi\n• L'aggiornamento continua a scaricarsi quando esci dall'app, con l'avanzamento in una notifica\n• Ora gli annunci aiutano a mantenere l'app gratuita\n• Menu più semplice\n• Le donazioni ora si fanno solo in Bitcoin",
+      "ja": "• Android 8 以降で動作するようになりました\n• アプリを離れてもアップデートのダウンロードが続き、進行状況は通知に表示されます\n• 広告によってアプリを無料で提供し続けます\n• メニューをシンプルに\n• 寄付はビットコインのみになりました",
+      "ko": "• 이제 Android 8 이상에서 작동합니다\n• 앱을 나가도 업데이트 다운로드가 계속되며 진행 상황이 알림에 표시됩니다\n• 이제 광고가 앱을 무료로 유지하는 데 도움을 줍니다\n• 더 간단해진 메뉴\n• 이제 후원은 비트코인으로만 받습니다",
+      "pt": "• Agora funciona a partir do Android 8\n• A atualização continua baixando quando você sai do app, com o progresso em uma notificação\n• Agora os anúncios ajudam a manter o app gratuito\n• Menu mais simples\n• As doações agora são apenas em Bitcoin",
+      "ru": "• Теперь работает на Android 8 и новее\n• Обновление продолжает скачиваться, когда вы выходите из приложения, а ход загрузки виден в уведомлении\n• Теперь реклама помогает оставить приложение бесплатным\n• Упрощённое меню\n• Пожертвования теперь принимаются только в Bitcoin",
+      "zh": "• 现已支持 Android 8 及更高版本\n• 离开应用后更新仍会继续下载，进度显示在通知中\n• 现在由广告帮助应用保持免费\n• 菜单更简洁\n• 现在仅接受比特币捐赠"
     },
     "apk": {
-      "arm64-v8a": "https://github.com/Oussama4422/Myvideodownloader/releases/download/v1.5.6/MyVideoDownloader-v1.5.6-arm64-v8a.apk",
-      "armeabi-v7a": "https://github.com/Oussama4422/Myvideodownloader/releases/download/v1.5.6/MyVideoDownloader-v1.5.6-armeabi-v7a.apk",
-      "x86_64": "https://github.com/Oussama4422/Myvideodownloader/releases/download/v1.5.6/MyVideoDownloader-v1.5.6-x86_64.apk",
-      "universal": "https://github.com/Oussama4422/Myvideodownloader/releases/download/v1.5.6/MyVideoDownloader-v1.5.6-universal.apk"
+      "arm64-v8a": "https://github.com/Oussama4422/Myvideodownloader/releases/download/v1.6.5/MyVideoDownloader-v1.6.5-arm64-v8a.apk",
+      "armeabi-v7a": "https://github.com/Oussama4422/Myvideodownloader/releases/download/v1.6.5/MyVideoDownloader-v1.6.5-armeabi-v7a.apk",
+      "x86_64": "https://github.com/Oussama4422/Myvideodownloader/releases/download/v1.6.5/MyVideoDownloader-v1.6.5-x86_64.apk",
+      "universal": "https://github.com/Oussama4422/Myvideodownloader/releases/download/v1.6.5/MyVideoDownloader-v1.6.5-universal.apk"
     },
     "sha256": {
-      "arm64-v8a": "f6ab59d33b12ae409c3bcbfd86cac7e25b5eb99c4108b64823ceb9b4365af0a2",
-      "armeabi-v7a": "9748d6f6d8acf6010e842b81cb1f37cb04b6478e0731a298b7ac27db5e49a464",
-      "x86_64": "46308dc939b20f74cd8237b869c556bce5983438edb40ee493d4abd7959ce03b",
-      "universal": "75266bdb4f71d574060d54208067e784740d381c69720ff53f02ea495b7ee4f2"
+      "arm64-v8a": "a576791592bdec05c682f315c0cc4ba76d29e43462f86a5186ad246fe2c1f5cc",
+      "armeabi-v7a": "47c1805547bc7fab84920c410a207d39c190ae61ea235cf54e0da07463338d1a",
+      "x86_64": "b26ba0dba64bae047533117a8341c51a51c8b94bf5828f725785cc3c842fd741",
+      "universal": "adf8a32c1581fa5af6e411c3f192e6b109678be72d1db7b129ffbfdfda3d46fa"
     },
     "size": {
-      "arm64-v8a": 66266150,
-      "armeabi-v7a": 59095690,
-      "x86_64": 69271780,
-      "universal": 226736372
+      "arm64-v8a": 63963166,
+      "armeabi-v7a": 56792706,
+      "x86_64": 66968796,
+      "universal": 224433392
     },
     "page": "https://videodownloader.my/en/download"
   },
